@@ -1,1 +1,1 @@
-<img src="./resolph-wordmark.svg" alt="Resolph" width="100%">
+<a href="https://resolph.nl/"><img src="./resolph-handen.gif" alt="Resolph" width="100%"></a>
